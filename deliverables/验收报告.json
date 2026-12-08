@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-12-08T12:26:43+0000",
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "CLI 首次交付退出码 0",
+      "ok": true,
+      "detail": "wall=0.65s"
+    },
+    {
+      "name": "事故交付-报告一致",
+      "ok": true,
+      "detail": "segments=4"
+    },
+    {
+      "name": "新批千倍单位被跨格对齐核实",
+      "ok": true,
+      "detail": "{\"batch_id\": \"NEW-SCANNER-1208\", \"verified\": true, \"scale_to_mm\": 0.001, \"unit_label\": \"µm/0.001 mm（新批约千倍）\", \"evidence\": \"cross_alignment\", \"reason\": \"表头/声明口径 mm 不成立（量程通过率 0.00%）；候选因子 0.001 使 100.00% 读数进入量程，并与已核实旧表 15 个同"
+    },
+    {
+      "name": "旧表按表头+量程自洽核实",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "不明单位批次不得核实",
+      "ok": true,
+      "detail": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。"
+    },
+    {
+      "name": "叙事断言-东侧#2=计划刮冰",
+      "ok": true,
+      "detail": "actual=计划刮冰 mean=1.903275"
+    },
+    {
+      "name": "叙事断言-东侧#3=计划刮冰",
+      "ok": true,
+      "detail": "actual=计划刮冰 mean=1.57765"
+    },
+    {
+      "name": "叙事断言-东侧#4=低洼补冰",
+      "ok": true,
+      "detail": "actual=低洼补冰 mean=-0.81505"
+    },
+    {
+      "name": "叙事断言-东侧#5=计划刮冰",
+      "ok": true,
+      "detail": "actual=计划刮冰 mean=2.072475"
+    },
+    {
+      "name": "叙事断言-中线#2=重测网格",
+      "ok": true,
+      "detail": "actual=重测网格 mean=0.827275"
+    },
+    {
+      "name": "叙事断言-西侧#1=常规巡检",
+      "ok": true,
+      "detail": "actual=常规巡检 mean=0.039675"
+    },
+    {
+      "name": "中线2格双测头差≥0.25",
+      "ok": true,
+      "detail": "gap=0.72685"
+    },
+    {
+      "name": "东侧2、3连续合段且4格低洼为间隔",
+      "ok": true,
+      "detail": "[[\"SG-E-01\", [\"东侧#2\", \"东侧#3\"]], [\"SG-E-02\", [\"东侧#5\"]]]"
+    },
+    {
+      "name": "全部一致性校验通过",
+      "ok": true,
+      "detail": "刮冰格 6，段成员 6，去重后 6。; 每段均为同条带相邻整数格且端点一致。; 进入刮程段的非刮冰格：无。; 分格明细中的 segment_id 与段汇总完全对应。"
+    },
+    {
+      "name": "交付物存在-刮程_可签发.csv",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "交付物存在-补测清单.csv",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "交付物存在-刮程_已签发交接.csv",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "交付物存在-分格结论明细.csv",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "交付物存在-交接台账.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "首次签发仅含东侧2、3且不重复",
+      "ok": true,
+      "detail": "['东侧#2', '东侧#3']"
+    },
+    {
+      "name": "补测清单含单位未核实的西侧17-20",
+      "ok": true,
+      "detail": "queue keys=['东侧#4', '中线#2', '西侧#17', '西侧#18', '西侧#19', '西侧#2', '西侧#20']"
+    },
+    {
+      "name": "补测清单含中线2双测头偏差与东侧4低洼",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "可签发刮程中东侧段数=2（E2-3、E5）",
+      "ok": true,
+      "detail": "[('SG-E-01', '东侧', '东侧#2;东侧#3'), ('SG-E-02', '东侧', '东侧#5'), ('SG-M-01', '中线', '中线#4;中线#5'), ('SG-W-01', '西侧', '西侧#4')]"
+    },
+    {
+      "name": "重复签发 CLI 成功",
+      "ok": true,
+      "detail": "{\n  \"delivery_id\": \"DL-2721626E5D9A\",\n  \"out_dir\": \"/workspace/deliverables\",\n  \"artifacts\": [\n    \"刮程_可签发.csv\",\n    \"分格结论明细.csv\",\n    \"补测清单.csv\",\n    \"刮程_已签发交接.csv\",\n    \"交接台账.json\"\n  ],\n  \"inputs\": "
+    },
+    {
+      "name": "重复签发已确认格不新增",
+      "ok": true,
+      "detail": "{\"new_keys\": [], \"existing_keys\": [\"东侧#2\", \"东侧#3\"], \"signature\": {\"delivery_id\": \"DL-2721626E5D9A\", \"reviewer\": \"reviewer@demo.local\", \"note\": \"21:40 班次交付：勾选同条带连续刮程格。\", \"signed_at\": \"2026-12-08T12:26:43+00:00\", \"keys\": [\"东侧#2\", \"东侧#3\"], \"new_keys\": [], \"existing_keys\": [\"东侧#2\", \"东侧#3\"], \"segments\": "
+    },
+    {
+      "name": "交接 CSV 仍只有两行且键唯一",
+      "ok": true,
+      "detail": "['东侧#2', '东侧#3']"
+    },
+    {
+      "name": "台账 confirmed 恰为 2 格",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "5000x60 压力 CLI 成功",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "压力规模=5000 行/60 测次",
+      "ok": true,
+      "detail": "{\"batch_count\": 6, \"parsed_ok\": 6, \"failed_batches\": 0, \"total_rows\": 5000, \"line_errors\": 0, \"scan_count\": 60, \"physical_cell_count\": 84, \"recheck_observations_merged\": 0}"
+    },
+    {
+      "name": "单次分析 ≤ 2 秒",
+      "ok": true,
+      "detail": "analysis=49.06 ms, subprocess wall=112 ms"
+    },
+    {
+      "name": "子进程端到端墙钟 ≤ 2 秒",
+      "ok": true,
+      "detail": "wall=0.112s"
+    },
+    {
+      "name": "峰值内存 ≤ 300 MiB",
+      "ok": true,
+      "detail": "peak_rss=26.9 MiB"
+    },
+    {
+      "name": "压力后三批千倍数据全部对齐核实",
+      "ok": true,
+      "detail": "aligned=['批次04_测次31-40_千倍新批', '批次05_测次41-50_千倍新批', '批次06_测次51-60_千倍新批']"
+    },
+    {
+      "name": "压力运行段一致性通过",
+      "ok": true,
+      "detail": "segments=6"
+    },
+    {
+      "name": "持续双测头偏差格 中线#12 被分流重测",
+      "ok": true,
+      "detail": "{\"cell_key\": \"中线#12\", \"strip\": \"中线\", \"cell\": 12, \"decision\": \"重测网格\", \"reason\": \"双测头中位差值 0.750 mm 超过 0.25 mm，不能用均值代替实地复核。\", \"aligned_mean_mm\": 1.97265, \"gauge_difference_mm\": 0.75, \"spread_q90_q10_mm\":"
+    },
+    {
+      "name": "重试场景具备可签发段",
+      "ok": true,
+      "detail": "segments=6"
+    },
+    {
+      "name": "最后一批失败后重试成功",
+      "ok": true,
+      "detail": "attempts=2 events=[{'attempt': 1, 'ok': False, 'error': '模拟最后一批写入未完成：CSV 尾部截断', 'error_type': 'BatchParseError', 'elapsed_ms': 0.006}, {'attempt': 2, 'ok': True, 'elapsed_ms': 1.548, 'rows': 830, 'line_errors': 0}]"
+    },
+    {
+      "name": "重试后 5000 格全部进入分析",
+      "ok": true,
+      "detail": "rows=5000"
+    },
+    {
+      "name": "重试场景分析 ≤ 2 秒",
+      "ok": true,
+      "detail": "104.0 ms"
+    },
+    {
+      "name": "重试+重跑后已确认格不重复",
+      "ok": true,
+      "detail": "first_new=['东侧#1', '东侧#2'] rerun={'new_keys': [], 'existing_keys': ['东侧#1', '东侧#2'], 'signature': {'delivery_id': 'DL-CF5FA590FC4A', 'reviewer': '夜班复核员', 'note': '21:40 班次交付：勾选同条带连续刮程格。', 'signed_at': '2026-12-08T12:26:43+00:00', 'keys': ['东侧#1', '东侧#2'], 'new_keys': [], 'existing_keys': ['东侧#1', '东侧#2'], 'segments': ['SG-E-01']}}"
+    },
+    {
+      "name": "闭环-不明格进入待补",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "闭环-补测复核判定为刮冰候选",
+      "ok": true,
+      "detail": "{\"cell_key\": \"西侧#18\", \"strip\": \"西侧\", \"cell\": 18, \"decision\": \"计划刮冰\", \"reason\": \"对齐均值 2.195 mm ≥ 0.35 mm（无变换模型，按物理阈值放行）。\", \"aligned_mean_mm\": 2.195, \"gauge_difference_mm\": 0.03, \"spread_max_mm\": 0.0, \"observation_count\": 1, \"sample_ids\": [\"RC-W18\"]}"
+    },
+    {
+      "name": "闭环-台账保留复核历史并转候选",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "闭环-补测格回流后可签发且旧确认不重复",
+      "ok": true,
+      "detail": "['东侧#2', '东侧#3', '西侧#18']"
+    }
+  ],
+  "stress": {
+    "perf": {
+      "total_elapsed_ms": 49.06,
+      "parse_ms": 10.66,
+      "unit_verification_ms": 23.36,
+      "align_classify_ms": 4.32,
+      "queue_sign_ms": 0.03,
+      "artifact_ms": 9.98,
+      "peak_rss_mib": 26.9,
+      "limit_analysis_ms": 2000,
+      "limit_peak_rss_mib": 300
+    },
+    "wall_s": 0.11167176906019449,
+    "retry": [
+      {
+        "attempt": 1,
+        "ok": false,
+        "error": "模拟最后一批写入未完成：CSV 尾部截断",
+        "error_type": "BatchParseError",
+        "elapsed_ms": 0.006
+      },
+      {
+        "attempt": 2,
+        "ok": true,
+        "elapsed_ms": 1.548,
+        "rows": 830,
+        "line_errors": 0
+      }
+    ],
+    "tmp": "/tmp/delivery-accept-r288kz72"
+  },
+  "deliverables": {
+    "dir": "/workspace/deliverables",
+    "files": [
+      "交接台账.json",
+      "交接报告.json",
+      "分格结论明细.csv",
+      "刮程_可签发.csv",
+      "刮程_已签发交接.csv",
+      "补测清单.csv",
+      "验收报告.json"
+    ]
+  }
+}

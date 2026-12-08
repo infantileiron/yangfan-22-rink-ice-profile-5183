@@ -1,0 +1,1173 @@
+{
+  "delivery_id": "DL-2721626E5D9A",
+  "generated_at": "2026-12-08T12:26:43+00:00",
+  "deadline": "21:40",
+  "scrape_z": 1.55,
+  "consistent": true,
+  "inputs": {
+    "batch_count": 3,
+    "parsed_ok": 3,
+    "failed_batches": 0,
+    "total_rows": 274,
+    "line_errors": 0,
+    "scan_count": 8,
+    "physical_cell_count": 15,
+    "recheck_observations_merged": 0
+  },
+  "performance": {
+    "total_elapsed_ms": 306.39,
+    "parse_ms": 1.0,
+    "unit_verification_ms": 1.1,
+    "align_classify_ms": 301.12,
+    "queue_sign_ms": 0.06,
+    "artifact_ms": 2.73,
+    "peak_rss_mib": 102.02,
+    "limit_analysis_ms": 2000,
+    "limit_peak_rss_mib": 300
+  },
+  "model": {
+    "fitted": true,
+    "fit_cells": 144,
+    "lambda": -1.57553
+  },
+  "batches": [
+    {
+      "batch_id": "UNKNOWN-UNIT-1208",
+      "name": "单位不明混批",
+      "sha256": "07eb72e9ae159880efbd7dd205500ec28b8a404329cf9380430a9547225c1cd0",
+      "status": "ok",
+      "attempts": 1,
+      "row_count": 4,
+      "line_error_count": 0,
+      "error": null,
+      "declared_unit": null,
+      "canonical": false,
+      "events": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "elapsed_ms": 0.32,
+          "rows": 4,
+          "line_errors": 0
+        }
+      ]
+    },
+    {
+      "batch_id": "NEW-SCANNER-1208",
+      "name": "扫描车新批（疑似千倍）",
+      "sha256": "1da81a2c765f9fd3fba6a0772220ff054645fb5dd76afb45e870610563681c4d",
+      "status": "ok",
+      "attempts": 1,
+      "row_count": 15,
+      "line_error_count": 0,
+      "error": null,
+      "declared_unit": null,
+      "canonical": false,
+      "events": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "elapsed_ms": 0.108,
+          "rows": 15,
+          "line_errors": 0
+        }
+      ]
+    },
+    {
+      "batch_id": "OLD-TABLE-1129",
+      "name": "旧表（mm 口径）",
+      "sha256": "8fda4e7bf39e9ee76c1a75f750c7677a9d6519e773a117ee8e5c31e778187b9a",
+      "status": "ok",
+      "attempts": 1,
+      "row_count": 255,
+      "line_error_count": 0,
+      "error": null,
+      "declared_unit": null,
+      "canonical": false,
+      "events": [
+        {
+          "attempt": 1,
+          "ok": true,
+          "elapsed_ms": 0.553,
+          "rows": 255,
+          "line_errors": 0
+        }
+      ]
+    }
+  ],
+  "unit_verdicts": {
+    "OLD-TABLE-1129": {
+      "batch_id": "OLD-TABLE-1129",
+      "verified": true,
+      "scale_to_mm": 1.0,
+      "unit_label": "mm（表头口径）",
+      "evidence": "header_envelope",
+      "reason": "声明单位 mm 的换算结果有 100.00% 落在 ±15 mm 物理量程内，双测头差合格比例 99.61%。",
+      "raw_unit_hint": "mm",
+      "declared_scale": 1.0,
+      "envelope_fraction": 1.0,
+      "gauge_fraction": 0.996078,
+      "matched_keys": 0,
+      "alignment_residual_mm": null,
+      "sign_agreement": null,
+      "magnitude_ratio": null,
+      "candidates": [
+        {
+          "scale_to_mm": 1.0,
+          "unit_label": "mm（表头口径）",
+          "envelope_fraction": 1.0,
+          "gauge_fraction": 0.996078,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        },
+        {
+          "scale_to_mm": 0.001,
+          "unit_label": "µm/0.001 mm（新批约千倍）",
+          "envelope_fraction": 1.0,
+          "gauge_fraction": 1.0,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        },
+        {
+          "scale_to_mm": 1000.0,
+          "unit_label": "m（米）",
+          "envelope_fraction": 0.031373,
+          "gauge_fraction": 0.011765,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        },
+        {
+          "scale_to_mm": 0.01,
+          "unit_label": "cm（厘米）",
+          "envelope_fraction": 1.0,
+          "gauge_fraction": 1.0,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        },
+        {
+          "scale_to_mm": 1e-06,
+          "unit_label": "nm（纳米）",
+          "envelope_fraction": 1.0,
+          "gauge_fraction": 1.0,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        }
+      ]
+    },
+    "UNKNOWN-UNIT-1208": {
+      "batch_id": "UNKNOWN-UNIT-1208",
+      "verified": false,
+      "scale_to_mm": 0.001,
+      "unit_label": "µm/0.001 mm（新批约千倍）",
+      "evidence": "envelope_only",
+      "reason": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+      "raw_unit_hint": "mm",
+      "declared_scale": 1.0,
+      "envelope_fraction": 1.0,
+      "gauge_fraction": 0.0,
+      "matched_keys": 0,
+      "alignment_residual_mm": null,
+      "sign_agreement": null,
+      "magnitude_ratio": null,
+      "candidates": [
+        {
+          "scale_to_mm": 1.0,
+          "unit_label": "mm（表头口径）",
+          "envelope_fraction": 0.0,
+          "gauge_fraction": 0.0,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        },
+        {
+          "scale_to_mm": 0.001,
+          "unit_label": "µm/0.001 mm（新批约千倍）",
+          "envelope_fraction": 1.0,
+          "gauge_fraction": 0.0,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        },
+        {
+          "scale_to_mm": 1000.0,
+          "unit_label": "m（米）",
+          "envelope_fraction": 0.0,
+          "gauge_fraction": 0.0,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        },
+        {
+          "scale_to_mm": 0.01,
+          "unit_label": "cm（厘米）",
+          "envelope_fraction": 0.0,
+          "gauge_fraction": 0.0,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        },
+        {
+          "scale_to_mm": 1e-06,
+          "unit_label": "nm（纳米）",
+          "envelope_fraction": 1.0,
+          "gauge_fraction": 1.0,
+          "matched_keys": 0,
+          "residual_mm": null,
+          "sign_agreement": null,
+          "magnitude_ratio": null
+        }
+      ]
+    },
+    "NEW-SCANNER-1208": {
+      "batch_id": "NEW-SCANNER-1208",
+      "verified": true,
+      "scale_to_mm": 0.001,
+      "unit_label": "µm/0.001 mm（新批约千倍）",
+      "evidence": "cross_alignment",
+      "reason": "表头/声明口径 mm 不成立（量程通过率 0.00%）；候选因子 0.001 使 100.00% 读数进入量程，并与已核实旧表 15 个同条带同格读数对齐（中位残差 0.0095 mm，符号一致 1.0，量级比 0.9879）。",
+      "raw_unit_hint": "mm",
+      "declared_scale": 1.0,
+      "envelope_fraction": 1.0,
+      "gauge_fraction": 0.933333,
+      "matched_keys": 15,
+      "alignment_residual_mm": 0.0095,
+      "sign_agreement": 1.0,
+      "magnitude_ratio": 0.9879,
+      "candidates": [
+        {
+          "scale_to_mm": 1.0,
+          "unit_label": "mm（表头口径）",
+          "envelope_fraction": 0.0,
+          "gauge_fraction": 0.0,
+          "matched_keys": 15,
+          "residual_mm": 809.28,
+          "sign_agreement": 1.0,
+          "magnitude_ratio": 987.9268
+        },
+        {
+          "scale_to_mm": 0.001,
+          "unit_label": "µm/0.001 mm（新批约千倍）",
+          "envelope_fraction": 1.0,
+          "gauge_fraction": 0.933333,
+          "matched_keys": 15,
+          "residual_mm": 0.0095,
+          "sign_agreement": 1.0,
+          "magnitude_ratio": 0.9879
+        },
+        {
+          "scale_to_mm": 1000.0,
+          "unit_label": "m（米）",
+          "envelope_fraction": 0.0,
+          "gauge_fraction": 0.0,
+          "matched_keys": 15,
+          "residual_mm": 810099.18,
+          "sign_agreement": 1.0,
+          "magnitude_ratio": 987926.8293
+        },
+        {
+          "scale_to_mm": 0.01,
+          "unit_label": "cm（厘米）",
+          "envelope_fraction": 0.666667,
+          "gauge_fraction": 0.266667,
+          "matched_keys": 15,
+          "residual_mm": 7.281,
+          "sign_agreement": 1.0,
+          "magnitude_ratio": 9.8793
+        },
+        {
+          "scale_to_mm": 1e-06,
+          "unit_label": "nm（纳米）",
+          "envelope_fraction": 1.0,
+          "gauge_fraction": 1.0,
+          "matched_keys": 15,
+          "residual_mm": 0.81919,
+          "sign_agreement": 1.0,
+          "magnitude_ratio": 0.001
+        }
+      ]
+    }
+  },
+  "retry_log": [],
+  "cell_rows": [
+    {
+      "cell_key": "东侧#1",
+      "strip": "东侧",
+      "cell": 1,
+      "decision": "常规巡检",
+      "reason": "对齐均值 0.104 mm 未达到刮冰/补冰阈值。",
+      "aligned_mean_mm": 0.104,
+      "gauge_difference_mm": 0.0304,
+      "spread_q90_q10_mm": 0.012,
+      "spread_max_mm": 0.012,
+      "transformed_z": 0.7276,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-E01",
+        "SW-1208-E01"
+      ],
+      "representative_sample_id": "SW-N-E01",
+      "has_unverified_source": false,
+      "segment_id": null,
+      "confirmed": false
+    },
+    {
+      "cell_key": "东侧#2",
+      "strip": "东侧",
+      "cell": 2,
+      "decision": "计划刮冰",
+      "reason": "对齐均值 1.903 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.16 ≥ 1.55。",
+      "aligned_mean_mm": 1.903275,
+      "gauge_difference_mm": 0.01155,
+      "spread_q90_q10_mm": 0.01345,
+      "spread_max_mm": 0.01345,
+      "transformed_z": 2.163,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-E02",
+        "SW-1208-E02"
+      ],
+      "representative_sample_id": "SW-N-E02",
+      "has_unverified_source": false,
+      "segment_id": "SG-E-01",
+      "confirmed": false
+    },
+    {
+      "cell_key": "东侧#3",
+      "strip": "东侧",
+      "cell": 3,
+      "decision": "计划刮冰",
+      "reason": "对齐均值 1.578 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.08 ≥ 1.55。",
+      "aligned_mean_mm": 1.57765,
+      "gauge_difference_mm": 0.0637,
+      "spread_q90_q10_mm": 0.0053,
+      "spread_max_mm": 0.0053,
+      "transformed_z": 2.0805,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-E03",
+        "SW-1208-E03"
+      ],
+      "representative_sample_id": "SW-N-E03",
+      "has_unverified_source": false,
+      "segment_id": "SG-E-01",
+      "confirmed": false
+    },
+    {
+      "cell_key": "东侧#4",
+      "strip": "东侧",
+      "cell": 4,
+      "decision": "低洼补冰",
+      "reason": "对齐高差 -0.815 mm 达到低洼阈值 -0.55 mm，独立分流补冰。",
+      "aligned_mean_mm": -0.81505,
+      "gauge_difference_mm": 0.0281,
+      "spread_q90_q10_mm": 0.0099,
+      "spread_max_mm": 0.0099,
+      "transformed_z": -6.602,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-E04",
+        "SW-1208-E04"
+      ],
+      "representative_sample_id": "SW-N-E04",
+      "has_unverified_source": false,
+      "segment_id": null,
+      "confirmed": false
+    },
+    {
+      "cell_key": "东侧#5",
+      "strip": "东侧",
+      "cell": 5,
+      "decision": "计划刮冰",
+      "reason": "对齐均值 2.072 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.20 ≥ 1.55。",
+      "aligned_mean_mm": 2.072475,
+      "gauge_difference_mm": 0.03755,
+      "spread_q90_q10_mm": 0.01505,
+      "spread_max_mm": 0.01505,
+      "transformed_z": 2.1971,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-E05",
+        "SW-1208-E05"
+      ],
+      "representative_sample_id": "SW-N-E05",
+      "has_unverified_source": false,
+      "segment_id": "SG-E-02",
+      "confirmed": false
+    },
+    {
+      "cell_key": "中线#1",
+      "strip": "中线",
+      "cell": 1,
+      "decision": "常规巡检",
+      "reason": "对齐均值 0.153 mm 未达到刮冰/补冰阈值。",
+      "aligned_mean_mm": 0.153125,
+      "gauge_difference_mm": 0.05955,
+      "spread_q90_q10_mm": 0.01375,
+      "spread_max_mm": 0.01375,
+      "transformed_z": 0.8493,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-M01",
+        "SW-1208-M01"
+      ],
+      "representative_sample_id": "SW-N-M01",
+      "has_unverified_source": false,
+      "segment_id": null,
+      "confirmed": false
+    },
+    {
+      "cell_key": "中线#2",
+      "strip": "中线",
+      "cell": 2,
+      "decision": "重测网格",
+      "reason": "双测头中位差值 0.727 mm 超过 0.25 mm，不能用均值代替实地复核。",
+      "aligned_mean_mm": 0.827275,
+      "gauge_difference_mm": 0.72685,
+      "spread_q90_q10_mm": 0.00545,
+      "spread_max_mm": 0.00545,
+      "transformed_z": 1.7333,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-M02",
+        "SW-1208-M02"
+      ],
+      "representative_sample_id": "SW-N-M02",
+      "has_unverified_source": false,
+      "segment_id": null,
+      "confirmed": false
+    },
+    {
+      "cell_key": "中线#3",
+      "strip": "中线",
+      "cell": 3,
+      "decision": "常规巡检",
+      "reason": "对齐均值 0.040 mm 未达到刮冰/补冰阈值。",
+      "aligned_mean_mm": 0.039925,
+      "gauge_difference_mm": 0.02955,
+      "spread_q90_q10_mm": 0.01015,
+      "spread_max_mm": 0.01015,
+      "transformed_z": 0.5463,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-M03",
+        "SW-1208-M03"
+      ],
+      "representative_sample_id": "SW-N-M03",
+      "has_unverified_source": false,
+      "segment_id": null,
+      "confirmed": false
+    },
+    {
+      "cell_key": "中线#4",
+      "strip": "中线",
+      "cell": 4,
+      "decision": "计划刮冰",
+      "reason": "对齐均值 1.548 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.07 ≥ 1.55。",
+      "aligned_mean_mm": 1.548275,
+      "gauge_difference_mm": 0.01295,
+      "spread_q90_q10_mm": 0.00655,
+      "spread_max_mm": 0.00655,
+      "transformed_z": 2.0717,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-M04",
+        "SW-1208-M04"
+      ],
+      "representative_sample_id": "SW-N-M04",
+      "has_unverified_source": false,
+      "segment_id": "SG-M-01",
+      "confirmed": false
+    },
+    {
+      "cell_key": "中线#5",
+      "strip": "中线",
+      "cell": 5,
+      "decision": "计划刮冰",
+      "reason": "对齐均值 1.690 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.11 ≥ 1.55。",
+      "aligned_mean_mm": 1.68975,
+      "gauge_difference_mm": 0.0298,
+      "spread_q90_q10_mm": 0.0095,
+      "spread_max_mm": 0.0095,
+      "transformed_z": 2.1118,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-M05",
+        "SW-1208-M05"
+      ],
+      "representative_sample_id": "SW-N-M05",
+      "has_unverified_source": false,
+      "segment_id": "SG-M-01",
+      "confirmed": false
+    },
+    {
+      "cell_key": "西侧#1",
+      "strip": "西侧",
+      "cell": 1,
+      "decision": "常规巡检",
+      "reason": "对齐均值 0.040 mm 未达到刮冰/补冰阈值。",
+      "aligned_mean_mm": 0.039675,
+      "gauge_difference_mm": 0.01605,
+      "spread_q90_q10_mm": 0.00065,
+      "spread_max_mm": 0.00065,
+      "transformed_z": 0.5455,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-W01",
+        "SW-1208-W01"
+      ],
+      "representative_sample_id": "SW-N-W01",
+      "has_unverified_source": false,
+      "segment_id": null,
+      "confirmed": false
+    },
+    {
+      "cell_key": "西侧#2",
+      "strip": "西侧",
+      "cell": 2,
+      "decision": "低洼补冰",
+      "reason": "对齐高差 -0.644 mm 达到低洼阈值 -0.55 mm，独立分流补冰。",
+      "aligned_mean_mm": -0.6441,
+      "gauge_difference_mm": 0.0516,
+      "spread_q90_q10_mm": 0.0082,
+      "spread_max_mm": 0.0082,
+      "transformed_z": -4.2291,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-W02",
+        "SW-1208-W02"
+      ],
+      "representative_sample_id": "SW-N-W02",
+      "has_unverified_source": false,
+      "segment_id": null,
+      "confirmed": false
+    },
+    {
+      "cell_key": "西侧#3",
+      "strip": "西侧",
+      "cell": 3,
+      "decision": "常规巡检",
+      "reason": "对齐均值 0.158 mm 未达到刮冰/补冰阈值。",
+      "aligned_mean_mm": 0.158225,
+      "gauge_difference_mm": 0.01925,
+      "spread_q90_q10_mm": 0.00355,
+      "spread_max_mm": 0.00355,
+      "transformed_z": 0.8611,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-W03",
+        "SW-1208-W03"
+      ],
+      "representative_sample_id": "SW-N-W03",
+      "has_unverified_source": false,
+      "segment_id": null,
+      "confirmed": false
+    },
+    {
+      "cell_key": "西侧#4",
+      "strip": "西侧",
+      "cell": 4,
+      "decision": "计划刮冰",
+      "reason": "对齐均值 1.409 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.03 ≥ 1.55。",
+      "aligned_mean_mm": 1.408975,
+      "gauge_difference_mm": 0.04455,
+      "spread_q90_q10_mm": 0.00795,
+      "spread_max_mm": 0.00795,
+      "transformed_z": 2.0262,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-W04",
+        "SW-1208-W04"
+      ],
+      "representative_sample_id": "SW-N-W04",
+      "has_unverified_source": false,
+      "segment_id": "SG-W-01",
+      "confirmed": false
+    },
+    {
+      "cell_key": "西侧#5",
+      "strip": "西侧",
+      "cell": 5,
+      "decision": "常规巡检",
+      "reason": "对齐均值 -0.233 mm 未达到刮冰/补冰阈值。",
+      "aligned_mean_mm": -0.232825,
+      "gauge_difference_mm": 0.04225,
+      "spread_q90_q10_mm": 0.01565,
+      "spread_max_mm": 0.01565,
+      "transformed_z": -0.6346,
+      "observation_count": 2,
+      "scan_count": 2,
+      "scan_ids": [
+        "SW-1129-N",
+        "SW-1208-NEW"
+      ],
+      "batch_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "unit_scales": {
+        "OLD-TABLE-1129": 1.0,
+        "NEW-SCANNER-1208": 0.001
+      },
+      "sample_ids": [
+        "SW-N-W05",
+        "SW-1208-W05"
+      ],
+      "representative_sample_id": "SW-N-W05",
+      "has_unverified_source": false,
+      "segment_id": null,
+      "confirmed": false
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "SG-E-01",
+      "strip": "东侧",
+      "from_cell": 2,
+      "through_cell": 3,
+      "cell_count": 2,
+      "cell_keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "representative_samples": {
+        "东侧#2": "SW-N-E02",
+        "东侧#3": "SW-N-E03"
+      },
+      "sample_ids": [
+        "SW-N-E02",
+        "SW-1208-E02",
+        "SW-N-E03",
+        "SW-1208-E03"
+      ],
+      "peak_cell": 2,
+      "peak_cell_key": "东侧#2",
+      "peak_mean_mm": 1.903275,
+      "min_mean_mm": 1.57765,
+      "max_mean_mm": 1.903275,
+      "max_transformed_z": 2.163,
+      "scan_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "status": "待签发"
+    },
+    {
+      "segment_id": "SG-E-02",
+      "strip": "东侧",
+      "from_cell": 5,
+      "through_cell": 5,
+      "cell_count": 1,
+      "cell_keys": [
+        "东侧#5"
+      ],
+      "representative_samples": {
+        "东侧#5": "SW-N-E05"
+      },
+      "sample_ids": [
+        "SW-N-E05",
+        "SW-1208-E05"
+      ],
+      "peak_cell": 5,
+      "peak_cell_key": "东侧#5",
+      "peak_mean_mm": 2.072475,
+      "min_mean_mm": 2.072475,
+      "max_mean_mm": 2.072475,
+      "max_transformed_z": 2.1971,
+      "scan_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "status": "待签发"
+    },
+    {
+      "segment_id": "SG-M-01",
+      "strip": "中线",
+      "from_cell": 4,
+      "through_cell": 5,
+      "cell_count": 2,
+      "cell_keys": [
+        "中线#4",
+        "中线#5"
+      ],
+      "representative_samples": {
+        "中线#4": "SW-N-M04",
+        "中线#5": "SW-N-M05"
+      },
+      "sample_ids": [
+        "SW-N-M04",
+        "SW-1208-M04",
+        "SW-N-M05",
+        "SW-1208-M05"
+      ],
+      "peak_cell": 5,
+      "peak_cell_key": "中线#5",
+      "peak_mean_mm": 1.68975,
+      "min_mean_mm": 1.548275,
+      "max_mean_mm": 1.68975,
+      "max_transformed_z": 2.1118,
+      "scan_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "status": "待签发"
+    },
+    {
+      "segment_id": "SG-W-01",
+      "strip": "西侧",
+      "from_cell": 4,
+      "through_cell": 4,
+      "cell_count": 1,
+      "cell_keys": [
+        "西侧#4"
+      ],
+      "representative_samples": {
+        "西侧#4": "SW-N-W04"
+      },
+      "sample_ids": [
+        "SW-N-W04",
+        "SW-1208-W04"
+      ],
+      "peak_cell": 4,
+      "peak_cell_key": "西侧#4",
+      "peak_mean_mm": 1.408975,
+      "min_mean_mm": 1.408975,
+      "max_mean_mm": 1.408975,
+      "max_transformed_z": 2.0262,
+      "scan_count": 2,
+      "batch_ids": [
+        "NEW-SCANNER-1208",
+        "OLD-TABLE-1129"
+      ],
+      "status": "待签发"
+    }
+  ],
+  "consistency_checks": [
+    {
+      "check": "segment_members_equal_scrape_cells",
+      "ok": true,
+      "detail": "刮冰格 6，段成员 6，去重后 6。"
+    },
+    {
+      "check": "segments_contiguous_and_bounded",
+      "ok": true,
+      "detail": "每段均为同条带相邻整数格且端点一致。"
+    },
+    {
+      "check": "quarantine_never_enters_segments",
+      "ok": true,
+      "detail": "进入刮程段的非刮冰格：无。"
+    },
+    {
+      "check": "cell_segment_assignment_matches",
+      "ok": true,
+      "detail": "分格明细中的 segment_id 与段汇总完全对应。"
+    }
+  ],
+  "queue_groups": {
+    "补测-单位未核实": [
+      "西侧#17",
+      "西侧#18",
+      "西侧#19",
+      "西侧#20"
+    ],
+    "补测-双测头不一致": [
+      "中线#2"
+    ],
+    "补冰-低洼": [
+      "东侧#4",
+      "西侧#2"
+    ]
+  },
+  "queue_items": [
+    {
+      "item_id": "Q-UNIT-UNKNOWN-UNIT-1208-SW-UNK-W17",
+      "category": "补测-单位未核实",
+      "reason_code": "单位待核实",
+      "cell_key": "西侧#17",
+      "strip": "西侧",
+      "cell": 17,
+      "scan_id": "SW-1208-UNKNOWN",
+      "batch_ids": "UNKNOWN-UNIT-1208",
+      "sample_id": "SW-UNK-W17",
+      "raw_delta": -7448.2,
+      "raw_repeat": -5925.6,
+      "unit_hint": "delta_mm/repeat_mm",
+      "scale_to_mm": 0.001,
+      "aligned_mean_mm": "",
+      "gauge_difference_mm": "",
+      "detail": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+      "status": "单位待核实"
+    },
+    {
+      "item_id": "Q-UNIT-UNKNOWN-UNIT-1208-SW-UNK-W18",
+      "category": "补测-单位未核实",
+      "reason_code": "单位待核实",
+      "cell_key": "西侧#18",
+      "strip": "西侧",
+      "cell": 18,
+      "scan_id": "SW-1208-UNKNOWN",
+      "batch_ids": "UNKNOWN-UNIT-1208",
+      "sample_id": "SW-UNK-W18",
+      "raw_delta": -1596.6,
+      "raw_repeat": -4564.2,
+      "unit_hint": "delta_mm/repeat_mm",
+      "scale_to_mm": 0.001,
+      "aligned_mean_mm": "",
+      "gauge_difference_mm": "",
+      "detail": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+      "status": "单位待核实"
+    },
+    {
+      "item_id": "Q-UNIT-UNKNOWN-UNIT-1208-SW-UNK-W19",
+      "category": "补测-单位未核实",
+      "reason_code": "单位待核实",
+      "cell_key": "西侧#19",
+      "strip": "西侧",
+      "cell": 19,
+      "scan_id": "SW-1208-UNKNOWN",
+      "batch_ids": "UNKNOWN-UNIT-1208",
+      "sample_id": "SW-UNK-W19",
+      "raw_delta": 7950.4,
+      "raw_repeat": 2698.3,
+      "unit_hint": "delta_mm/repeat_mm",
+      "scale_to_mm": 0.001,
+      "aligned_mean_mm": "",
+      "gauge_difference_mm": "",
+      "detail": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+      "status": "单位待核实"
+    },
+    {
+      "item_id": "Q-UNIT-UNKNOWN-UNIT-1208-SW-UNK-W20",
+      "category": "补测-单位未核实",
+      "reason_code": "单位待核实",
+      "cell_key": "西侧#20",
+      "strip": "西侧",
+      "cell": 20,
+      "scan_id": "SW-1208-UNKNOWN",
+      "batch_ids": "UNKNOWN-UNIT-1208",
+      "sample_id": "SW-UNK-W20",
+      "raw_delta": 7605.4,
+      "raw_repeat": -3102.8,
+      "unit_hint": "delta_mm/repeat_mm",
+      "scale_to_mm": 0.001,
+      "aligned_mean_mm": "",
+      "gauge_difference_mm": "",
+      "detail": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+      "status": "单位待核实"
+    },
+    {
+      "item_id": "Q-1-中线#2",
+      "category": "补测-双测头不一致",
+      "reason_code": "重测网格",
+      "cell_key": "中线#2",
+      "strip": "中线",
+      "cell": 2,
+      "scan_id": "SW-1129-N,SW-1208-NEW",
+      "batch_ids": "NEW-SCANNER-1208,OLD-TABLE-1129",
+      "sample_id": "SW-N-M02",
+      "raw_delta": "",
+      "raw_repeat": "",
+      "unit_hint": "",
+      "scale_to_mm": "",
+      "aligned_mean_mm": 0.827275,
+      "gauge_difference_mm": 0.72685,
+      "detail": "双测头中位差值 0.727 mm 超过 0.25 mm，不能用均值代替实地复核。",
+      "status": "待补测"
+    },
+    {
+      "item_id": "Q-3-东侧#4",
+      "category": "补冰-低洼",
+      "reason_code": "低洼补冰",
+      "cell_key": "东侧#4",
+      "strip": "东侧",
+      "cell": 4,
+      "scan_id": "SW-1129-N,SW-1208-NEW",
+      "batch_ids": "NEW-SCANNER-1208,OLD-TABLE-1129",
+      "sample_id": "SW-N-E04",
+      "raw_delta": "",
+      "raw_repeat": "",
+      "unit_hint": "",
+      "scale_to_mm": "",
+      "aligned_mean_mm": -0.81505,
+      "gauge_difference_mm": 0.0281,
+      "detail": "对齐高差 -0.815 mm 达到低洼阈值 -0.55 mm，独立分流补冰。",
+      "status": "待补测"
+    },
+    {
+      "item_id": "Q-3-西侧#2",
+      "category": "补冰-低洼",
+      "reason_code": "低洼补冰",
+      "cell_key": "西侧#2",
+      "strip": "西侧",
+      "cell": 2,
+      "scan_id": "SW-1129-N,SW-1208-NEW",
+      "batch_ids": "NEW-SCANNER-1208,OLD-TABLE-1129",
+      "sample_id": "SW-N-W02",
+      "raw_delta": "",
+      "raw_repeat": "",
+      "unit_hint": "",
+      "scale_to_mm": "",
+      "aligned_mean_mm": -0.6441,
+      "gauge_difference_mm": 0.0516,
+      "detail": "对齐高差 -0.644 mm 达到低洼阈值 -0.55 mm，独立分流补冰。",
+      "status": "待补测"
+    }
+  ],
+  "signing": {
+    "new_keys": [],
+    "existing_keys": [
+      "东侧#2",
+      "东侧#3"
+    ],
+    "signature": {
+      "delivery_id": "DL-2721626E5D9A",
+      "reviewer": "reviewer@demo.local",
+      "note": "21:40 班次交付：勾选同条带连续刮程格。",
+      "signed_at": "2026-12-08T12:26:43+00:00",
+      "keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "new_keys": [],
+      "existing_keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "segments": [
+        "SG-E-01"
+      ]
+    }
+  },
+  "confirmed_keys": [
+    "东侧#2",
+    "东侧#3"
+  ],
+  "signed_row_count": 2,
+  "artifacts": [
+    "刮程_可签发.csv",
+    "分格结论明细.csv",
+    "补测清单.csv",
+    "刮程_已签发交接.csv",
+    "交接台账.json"
+  ],
+  "notes": [
+    "单位以物理量程 + 同条带同格跨批次对齐核实；未核实批次的格只进补测清单。",
+    "刮程段由对齐后的计划刮冰格按同条带相邻整数格合并，签发只覆盖勾选格。",
+    "批次解析失败按次数重试；台账按内容哈希与 cell_key 幂等，已确认格不重复。",
+    "补测复核读数写入台账后会在下次交付对齐时回流，待补格始终可复核。"
+  ]
+}

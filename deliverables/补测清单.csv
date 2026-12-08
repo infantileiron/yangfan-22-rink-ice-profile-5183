@@ -1,0 +1,8 @@
+﻿item_id,category,reason_code,cell_key,strip,cell,scan_id,batch_ids,sample_id,raw_delta,raw_repeat,unit_hint,scale_to_mm,aligned_mean_mm,gauge_difference_mm,detail,status
+Q-UNIT-UNKNOWN-UNIT-1208-SW-UNK-W17,补测-单位未核实,单位待核实,西侧#17,西侧,17,SW-1208-UNKNOWN,UNKNOWN-UNIT-1208,SW-UNK-W17,-7448.2,-5925.6,delta_mm/repeat_mm,0.001,,,候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。,单位待核实
+Q-UNIT-UNKNOWN-UNIT-1208-SW-UNK-W18,补测-单位未核实,单位待核实,西侧#18,西侧,18,SW-1208-UNKNOWN,UNKNOWN-UNIT-1208,SW-UNK-W18,-1596.6,-4564.2,delta_mm/repeat_mm,0.001,,,候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。,单位待核实
+Q-UNIT-UNKNOWN-UNIT-1208-SW-UNK-W19,补测-单位未核实,单位待核实,西侧#19,西侧,19,SW-1208-UNKNOWN,UNKNOWN-UNIT-1208,SW-UNK-W19,7950.4,2698.3,delta_mm/repeat_mm,0.001,,,候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。,单位待核实
+Q-UNIT-UNKNOWN-UNIT-1208-SW-UNK-W20,补测-单位未核实,单位待核实,西侧#20,西侧,20,SW-1208-UNKNOWN,UNKNOWN-UNIT-1208,SW-UNK-W20,7605.4,-3102.8,delta_mm/repeat_mm,0.001,,,候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。,单位待核实
+Q-1-中线#2,补测-双测头不一致,重测网格,中线#2,中线,2,"SW-1129-N,SW-1208-NEW","NEW-SCANNER-1208,OLD-TABLE-1129",SW-N-M02,,,,,0.827275,0.72685,双测头中位差值 0.727 mm 超过 0.25 mm，不能用均值代替实地复核。,待补测
+Q-3-东侧#4,补冰-低洼,低洼补冰,东侧#4,东侧,4,"SW-1129-N,SW-1208-NEW","NEW-SCANNER-1208,OLD-TABLE-1129",SW-N-E04,,,,,-0.81505,0.0281,对齐高差 -0.815 mm 达到低洼阈值 -0.55 mm，独立分流补冰。,待补测
+Q-3-西侧#2,补冰-低洼,低洼补冰,西侧#2,西侧,2,"SW-1129-N,SW-1208-NEW","NEW-SCANNER-1208,OLD-TABLE-1129",SW-N-W02,,,,,-0.6441,0.0516,对齐高差 -0.644 mm 达到低洼阈值 -0.55 mm，独立分流补冰。,待补测

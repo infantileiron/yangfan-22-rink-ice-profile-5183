@@ -80,6 +80,67 @@ curl -fsS http://127.0.0.1:19501/api/auth/login \
 5. 21:31 把中线 2 格的双测头偏差交回测量员，领取东侧低洼补冰单。
 6. 21:36 复核员勾选东侧 2、3 两格，签发后在同一刮程端点核对已签范围。
 
+## 21:40 混批单位对齐交付（新扫描车千倍高差事故）
+
+新扫描车批次的高度约为旧表的 **1000 倍**（设备实际输出微米级计数，CSV 表头仍写 `delta_mm`）。旧表与新批混排后，同一「条带 + 格号」会得到相差千倍的高低点，朴素阈值会把同一冰面切成互相矛盾的刮程与补测点。为此新增独立的批量交付子系统 `backend/src/business/delivery/`，在不改变既有 `/api/runs` Yeo–Johnson 流程的前提下，提供「物理量对齐后分流」的夜班交付链路。
+
+**单位核实（不盲信表头）**
+
+1. 表头/显式声明口径先过物理量程闸门（≥99% 读数落在 ±15 mm，沿用 `profile.json` 口径）；旧表由此成为已核实 mm 基准；
+2. 表头口径被数据否定的批次，在候选因子 `1 / 1e-3 / 1000 / 1e-2 / 1e-6`（原始值→mm）中选择能让读数回到量程、并与已核实基准**同条带同格对齐**的因子：≥3 个重合格、中位残差 ≤0.5 mm、符号一致 ≥90%、换算量级比 0.5–2（防止 `1e-6` 把值压成近零的伪候选）；
+3. 只有量程巧合、缺少同格对齐证据的批次判定为 `单位待核实`，其格点只进入补测清单，**绝不进入已确认刮程段**；
+4. 跨批次对齐只比较同一班次口径（`split=待排程`）的当前测格；历史拟合/留出测次仍只用于 Yeo–Johnson 标定。
+
+**对齐、分流与连续段**：同一 `(条带, 格号)` 的多次测次取稳健中位得到对齐高差与中位双测头差；阈值与既有规则完全一致（双测头差 >0.25 mm → 重测；≤ -0.55 mm → 低洼补冰；≥0.35 mm 且变换 z ≥ `scrape_z` → 计划刮冰；≥0.85 mm 未过 z → 高点复核），另加同格离散度闸门（q90–q10 >1 mm 或极差 >2 mm → 一致性复核）。刮冰格按同条带相邻整数格合并为稳定段号（如 `SG-E-01` = 东侧 2–3），并执行段/格一致性校验：段成员恰为全部刮冰格、区间连续、隔离格不泄漏、明细 `segment_id` 与段汇总一一对应。
+
+**重试与幂等**：批次按行流式解析，单行错误进 `line_errors` 不拖垮批次；表头/读取级致命失败按 `--retries`（默认 3）重新读取源（模拟最后一批写入未完成时重试成功）。JSON 交接台账（`交接台账.json`）按批次内容 SHA-256 登记，按 `cell_key` 对已确认格去重：重复签发只产生 `existing_keys`，交接 CSV 每格一行；补测复核读数写入台账后在下次交付对齐时回流，待补格始终可复核。个别批次失败或单位不明时，其余格照常产出交付物，交接不停车。
+
+**一键验收（固定种子，44 项断言）**
+
+```bash
+bash /workspace/run_acceptance.sh
+# 等价于：cd backend && python -m scripts.acceptance_delivery
+```
+
+脚本生成事故夹具（旧表=种子 255 行 mm；新批=今夜 15 格 ×1000 重扫；4 行单位不明批）与 **恰好 5,000 行 / 60 个测次 / 6 个批次** 的压力夹具（前 3 批 mm、后 3 批千倍），完成 CLI 交付、叙事断言、重复签发幂等、最后一批失败重试、补测闭环，并在子进程中测量性能。本次环境实测：5000×60 单次分析约 **40 ms**、子进程墙钟约 **0.08 s**、峰值 RSS 约 **27 MiB**（门限 2 s / 300 MiB）；结果写入 `deliverables/验收报告.json`（`all_passed=true`）。
+
+**交付物**（`/workspace/deliverables/`，UTF-8 BOM，Excel 可直接打开）
+
+| 文件 | 内容 |
+|---|---|
+| `刮程_可签发.csv` | 段级可签发刮程：段号、条带、起止格、成员键、峰值、z、各批次单位核实证据、状态 |
+| `分格结论明细.csv` | 每格对齐均值、双测头差、离散度、z、观测/测次/批次数、决策、段号、确认标记 |
+| `补测清单.csv` | 单位未核实、双测头不一致、同格冲突、低洼补冰、高点复核、批次失败/异常行，含原始值与候选换算因子 |
+| `刮程_已签发交接.csv` | 复核员签发后的逐格交接（复核人、时间、备注），按台账幂等生成 |
+| `交接报告.json` / `交接台账.json` | 全量报告（单位结论、重试日志、性能、一致性校验）与幂等台账 |
+| `input_batches/`、`验收夹具_5000x60/` | 事故与压力夹具原始 CSV 和批次清单，可重放 |
+
+**CLI**
+
+```bash
+cd /workspace/backend
+python -m src.business.delivery.cli run \
+  --input /workspace/deliverables/input_batches \
+  --out /workspace/deliverables \
+  --ledger /workspace/deliverables/交接台账.json \
+  --manifest /workspace/deliverables/input_batches/批次清单.json \
+  --approve '东侧#2,东侧#3' --reviewer reviewer@demo.local
+python -m src.business.delivery.cli recheck \
+  --ledger /workspace/deliverables/交接台账.json --key 西侧#18 --csv 补测读数.csv
+python -m pytest tests/ -q   # 10 个单元/回归测试
+```
+
+**HTTP 接口**（沿用 `/api` 前缀与 JWT 角色：分析员提交/复核补测，复核员签发，观察员只读）
+
+- `POST /api/delivery/runs`：提交 `{name?, scrape_z, batches:[{name, csv, batch_id?, unit?, canonical?}], approve?[], note?}`，同步返回报告并落盘；
+- `GET /api/delivery/runs`、`GET /api/delivery/runs/{id}`：列表/报告；
+- `POST /api/delivery/runs/{id}/sign`（reviewer）：`{keys:[cell_key...], note}` 幂等签发；
+- `POST /api/delivery/runs/{id}/recheck`（analyst）：`{key, csv, unit?}` 待补格复核回流；
+- `GET /api/delivery/runs/{id}/ledger`：台账；
+- `GET /api/delivery/runs/{id}/scrape.csv|detail.csv|remeasure.csv|handoff.csv`：导出四类 CSV。
+
+运行时状态目录由 `DELIVERY_HOME` 控制（缺省 `$ARTIFACTS_DIR/delivery` 或 `/tmp/delivery-home`）。
+
 ## 维护
 
 - 在容器内重播 seed，执行 `docker compose exec -T backend python -m scripts.seed_demo`。同内容只登记一次。

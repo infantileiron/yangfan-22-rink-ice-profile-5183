@@ -1,0 +1,16 @@
+﻿cell_key,strip,cell,decision,reason,aligned_mean_mm,gauge_difference_mm,spread_q90_q10_mm,spread_max_mm,transformed_z,observation_count,scan_count,scan_ids,batch_count,batch_ids,representative_sample_id,has_unverified_source,segment_id,confirmed
+东侧#1,东侧,1,常规巡检,对齐均值 0.104 mm 未达到刮冰/补冰阈值。,0.104,0.0304,0.012,0.012,0.7276,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-E01,False,,False
+东侧#2,东侧,2,计划刮冰,对齐均值 1.903 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.16 ≥ 1.55。,1.903275,0.01155,0.01345,0.01345,2.163,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-E02,False,SG-E-01,False
+东侧#3,东侧,3,计划刮冰,对齐均值 1.578 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.08 ≥ 1.55。,1.57765,0.0637,0.0053,0.0053,2.0805,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-E03,False,SG-E-01,False
+东侧#4,东侧,4,低洼补冰,对齐高差 -0.815 mm 达到低洼阈值 -0.55 mm，独立分流补冰。,-0.81505,0.0281,0.0099,0.0099,-6.602,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-E04,False,,False
+东侧#5,东侧,5,计划刮冰,对齐均值 2.072 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.20 ≥ 1.55。,2.072475,0.03755,0.01505,0.01505,2.1971,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-E05,False,SG-E-02,False
+中线#1,中线,1,常规巡检,对齐均值 0.153 mm 未达到刮冰/补冰阈值。,0.153125,0.05955,0.01375,0.01375,0.8493,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-M01,False,,False
+中线#2,中线,2,重测网格,双测头中位差值 0.727 mm 超过 0.25 mm，不能用均值代替实地复核。,0.827275,0.72685,0.00545,0.00545,1.7333,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-M02,False,,False
+中线#3,中线,3,常规巡检,对齐均值 0.040 mm 未达到刮冰/补冰阈值。,0.039925,0.02955,0.01015,0.01015,0.5463,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-M03,False,,False
+中线#4,中线,4,计划刮冰,对齐均值 1.548 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.07 ≥ 1.55。,1.548275,0.01295,0.00655,0.00655,2.0717,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-M04,False,SG-M-01,False
+中线#5,中线,5,计划刮冰,对齐均值 1.690 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.11 ≥ 1.55。,1.68975,0.0298,0.0095,0.0095,2.1118,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-M05,False,SG-M-01,False
+西侧#1,西侧,1,常规巡检,对齐均值 0.040 mm 未达到刮冰/补冰阈值。,0.039675,0.01605,0.00065,0.00065,0.5455,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-W01,False,,False
+西侧#2,西侧,2,低洼补冰,对齐高差 -0.644 mm 达到低洼阈值 -0.55 mm，独立分流补冰。,-0.6441,0.0516,0.0082,0.0082,-4.2291,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-W02,False,,False
+西侧#3,西侧,3,常规巡检,对齐均值 0.158 mm 未达到刮冰/补冰阈值。,0.158225,0.01925,0.00355,0.00355,0.8611,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-W03,False,,False
+西侧#4,西侧,4,计划刮冰,对齐均值 1.409 mm ≥ 0.35 mm 且 Yeo–Johnson z=2.03 ≥ 1.55。,1.408975,0.04455,0.00795,0.00795,2.0262,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-W04,False,SG-W-01,False
+西侧#5,西侧,5,常规巡检,对齐均值 -0.233 mm 未达到刮冰/补冰阈值。,-0.232825,0.04225,0.01565,0.01565,-0.6346,2,2,SW-1129-N;SW-1208-NEW,2,NEW-SCANNER-1208;OLD-TABLE-1129,SW-N-W05,False,,False

@@ -1,0 +1,455 @@
+{
+  "version": 1,
+  "created_at": "2026-12-08T12:22:45+00:00",
+  "updated_at": "2026-12-08T12:26:43+00:00",
+  "batches": {
+    "UNKNOWN-UNIT-1208": {
+      "batch_id": "UNKNOWN-UNIT-1208",
+      "name": "单位不明混批",
+      "sha256": "07eb72e9ae159880efbd7dd205500ec28b8a404329cf9380430a9547225c1cd0",
+      "status": "ok",
+      "attempts": 1,
+      "row_count": 4,
+      "line_error_count": 0,
+      "error": null,
+      "unit_verdict": {
+        "batch_id": "UNKNOWN-UNIT-1208",
+        "verified": false,
+        "scale_to_mm": 0.001,
+        "unit_label": "µm/0.001 mm（新批约千倍）",
+        "evidence": "envelope_only",
+        "reason": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+        "raw_unit_hint": "mm",
+        "declared_scale": 1.0,
+        "envelope_fraction": 1.0,
+        "gauge_fraction": 0.0,
+        "matched_keys": 0,
+        "alignment_residual_mm": null,
+        "sign_agreement": null,
+        "magnitude_ratio": null,
+        "candidates": [
+          {
+            "scale_to_mm": 1.0,
+            "unit_label": "mm（表头口径）",
+            "envelope_fraction": 0.0,
+            "gauge_fraction": 0.0,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          },
+          {
+            "scale_to_mm": 0.001,
+            "unit_label": "µm/0.001 mm（新批约千倍）",
+            "envelope_fraction": 1.0,
+            "gauge_fraction": 0.0,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          },
+          {
+            "scale_to_mm": 1000.0,
+            "unit_label": "m（米）",
+            "envelope_fraction": 0.0,
+            "gauge_fraction": 0.0,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          },
+          {
+            "scale_to_mm": 0.01,
+            "unit_label": "cm（厘米）",
+            "envelope_fraction": 0.0,
+            "gauge_fraction": 0.0,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          },
+          {
+            "scale_to_mm": 1e-06,
+            "unit_label": "nm（纳米）",
+            "envelope_fraction": 1.0,
+            "gauge_fraction": 1.0,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          }
+        ]
+      },
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:42+00:00",
+      "reingested": true
+    },
+    "NEW-SCANNER-1208": {
+      "batch_id": "NEW-SCANNER-1208",
+      "name": "扫描车新批（疑似千倍）",
+      "sha256": "1da81a2c765f9fd3fba6a0772220ff054645fb5dd76afb45e870610563681c4d",
+      "status": "ok",
+      "attempts": 1,
+      "row_count": 15,
+      "line_error_count": 0,
+      "error": null,
+      "unit_verdict": {
+        "batch_id": "NEW-SCANNER-1208",
+        "verified": true,
+        "scale_to_mm": 0.001,
+        "unit_label": "µm/0.001 mm（新批约千倍）",
+        "evidence": "cross_alignment",
+        "reason": "表头/声明口径 mm 不成立（量程通过率 0.00%）；候选因子 0.001 使 100.00% 读数进入量程，并与已核实旧表 15 个同条带同格读数对齐（中位残差 0.0095 mm，符号一致 1.0，量级比 0.9879）。",
+        "raw_unit_hint": "mm",
+        "declared_scale": 1.0,
+        "envelope_fraction": 1.0,
+        "gauge_fraction": 0.933333,
+        "matched_keys": 15,
+        "alignment_residual_mm": 0.0095,
+        "sign_agreement": 1.0,
+        "magnitude_ratio": 0.9879,
+        "candidates": [
+          {
+            "scale_to_mm": 1.0,
+            "unit_label": "mm（表头口径）",
+            "envelope_fraction": 0.0,
+            "gauge_fraction": 0.0,
+            "matched_keys": 15,
+            "residual_mm": 809.28,
+            "sign_agreement": 1.0,
+            "magnitude_ratio": 987.9268
+          },
+          {
+            "scale_to_mm": 0.001,
+            "unit_label": "µm/0.001 mm（新批约千倍）",
+            "envelope_fraction": 1.0,
+            "gauge_fraction": 0.933333,
+            "matched_keys": 15,
+            "residual_mm": 0.0095,
+            "sign_agreement": 1.0,
+            "magnitude_ratio": 0.9879
+          },
+          {
+            "scale_to_mm": 1000.0,
+            "unit_label": "m（米）",
+            "envelope_fraction": 0.0,
+            "gauge_fraction": 0.0,
+            "matched_keys": 15,
+            "residual_mm": 810099.18,
+            "sign_agreement": 1.0,
+            "magnitude_ratio": 987926.8293
+          },
+          {
+            "scale_to_mm": 0.01,
+            "unit_label": "cm（厘米）",
+            "envelope_fraction": 0.666667,
+            "gauge_fraction": 0.266667,
+            "matched_keys": 15,
+            "residual_mm": 7.281,
+            "sign_agreement": 1.0,
+            "magnitude_ratio": 9.8793
+          },
+          {
+            "scale_to_mm": 1e-06,
+            "unit_label": "nm（纳米）",
+            "envelope_fraction": 1.0,
+            "gauge_fraction": 1.0,
+            "matched_keys": 15,
+            "residual_mm": 0.81919,
+            "sign_agreement": 1.0,
+            "magnitude_ratio": 0.001
+          }
+        ]
+      },
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:42+00:00",
+      "reingested": true
+    },
+    "OLD-TABLE-1129": {
+      "batch_id": "OLD-TABLE-1129",
+      "name": "旧表（mm 口径）",
+      "sha256": "8fda4e7bf39e9ee76c1a75f750c7677a9d6519e773a117ee8e5c31e778187b9a",
+      "status": "ok",
+      "attempts": 1,
+      "row_count": 255,
+      "line_error_count": 0,
+      "error": null,
+      "unit_verdict": {
+        "batch_id": "OLD-TABLE-1129",
+        "verified": true,
+        "scale_to_mm": 1.0,
+        "unit_label": "mm（表头口径）",
+        "evidence": "header_envelope",
+        "reason": "声明单位 mm 的换算结果有 100.00% 落在 ±15 mm 物理量程内，双测头差合格比例 99.61%。",
+        "raw_unit_hint": "mm",
+        "declared_scale": 1.0,
+        "envelope_fraction": 1.0,
+        "gauge_fraction": 0.996078,
+        "matched_keys": 0,
+        "alignment_residual_mm": null,
+        "sign_agreement": null,
+        "magnitude_ratio": null,
+        "candidates": [
+          {
+            "scale_to_mm": 1.0,
+            "unit_label": "mm（表头口径）",
+            "envelope_fraction": 1.0,
+            "gauge_fraction": 0.996078,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          },
+          {
+            "scale_to_mm": 0.001,
+            "unit_label": "µm/0.001 mm（新批约千倍）",
+            "envelope_fraction": 1.0,
+            "gauge_fraction": 1.0,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          },
+          {
+            "scale_to_mm": 1000.0,
+            "unit_label": "m（米）",
+            "envelope_fraction": 0.031373,
+            "gauge_fraction": 0.011765,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          },
+          {
+            "scale_to_mm": 0.01,
+            "unit_label": "cm（厘米）",
+            "envelope_fraction": 1.0,
+            "gauge_fraction": 1.0,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          },
+          {
+            "scale_to_mm": 1e-06,
+            "unit_label": "nm（纳米）",
+            "envelope_fraction": 1.0,
+            "gauge_fraction": 1.0,
+            "matched_keys": 0,
+            "residual_mm": null,
+            "sign_agreement": null,
+            "magnitude_ratio": null
+          }
+        ]
+      },
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:42+00:00",
+      "reingested": true
+    }
+  },
+  "confirmed": {
+    "东侧#2": {
+      "cell_key": "东侧#2",
+      "strip": "东侧",
+      "cell": 2,
+      "segment_id": "SG-E-01",
+      "aligned_mean_mm": 1.903275,
+      "transformed_z": 2.163,
+      "representative_sample_id": "SW-N-E02",
+      "delivery_id": "DL-2721626E5D9A",
+      "reviewer": "reviewer@demo.local",
+      "signed_at": "2026-12-08T12:22:45+00:00",
+      "note": "21:40 班次交付：东侧2、3格连续刮程签发。",
+      "last_signed_at": "2026-12-08T12:26:43+00:00"
+    },
+    "东侧#3": {
+      "cell_key": "东侧#3",
+      "strip": "东侧",
+      "cell": 3,
+      "segment_id": "SG-E-01",
+      "aligned_mean_mm": 1.57765,
+      "transformed_z": 2.0805,
+      "representative_sample_id": "SW-N-E03",
+      "delivery_id": "DL-2721626E5D9A",
+      "reviewer": "reviewer@demo.local",
+      "signed_at": "2026-12-08T12:22:45+00:00",
+      "note": "21:40 班次交付：东侧2、3格连续刮程签发。",
+      "last_signed_at": "2026-12-08T12:26:43+00:00"
+    }
+  },
+  "pending": {
+    "西侧#17": {
+      "key": "西侧#17",
+      "category": "补测-单位未核实",
+      "reason_code": "单位待核实",
+      "strip": "西侧",
+      "cell": 17,
+      "batch_ids": "UNKNOWN-UNIT-1208",
+      "sample_id": "SW-UNK-W17",
+      "detail": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+      "status": "单位待核实",
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:43+00:00",
+      "history": []
+    },
+    "西侧#18": {
+      "key": "西侧#18",
+      "category": "补测-单位未核实",
+      "reason_code": "单位待核实",
+      "strip": "西侧",
+      "cell": 18,
+      "batch_ids": "UNKNOWN-UNIT-1208",
+      "sample_id": "SW-UNK-W18",
+      "detail": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+      "status": "单位待核实",
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:43+00:00",
+      "history": []
+    },
+    "西侧#19": {
+      "key": "西侧#19",
+      "category": "补测-单位未核实",
+      "reason_code": "单位待核实",
+      "strip": "西侧",
+      "cell": 19,
+      "batch_ids": "UNKNOWN-UNIT-1208",
+      "sample_id": "SW-UNK-W19",
+      "detail": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+      "status": "单位待核实",
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:43+00:00",
+      "history": []
+    },
+    "西侧#20": {
+      "key": "西侧#20",
+      "category": "补测-单位未核实",
+      "reason_code": "单位待核实",
+      "strip": "西侧",
+      "cell": 20,
+      "batch_ids": "UNKNOWN-UNIT-1208",
+      "sample_id": "SW-UNK-W20",
+      "detail": "候选因子 0.001 虽使读数进入量程，但与已核实基准的同格对齐不满足要求（重合 0 格，残差 None）。",
+      "status": "单位待核实",
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:43+00:00",
+      "history": []
+    },
+    "中线#2": {
+      "key": "中线#2",
+      "category": "补测-双测头不一致",
+      "reason_code": "重测网格",
+      "strip": "中线",
+      "cell": 2,
+      "batch_ids": "NEW-SCANNER-1208,OLD-TABLE-1129",
+      "sample_id": "SW-N-M02",
+      "detail": "双测头中位差值 0.727 mm 超过 0.25 mm，不能用均值代替实地复核。",
+      "status": "待补测",
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:43+00:00",
+      "history": []
+    },
+    "东侧#4": {
+      "key": "东侧#4",
+      "category": "补冰-低洼",
+      "reason_code": "低洼补冰",
+      "strip": "东侧",
+      "cell": 4,
+      "batch_ids": "NEW-SCANNER-1208,OLD-TABLE-1129",
+      "sample_id": "SW-N-E04",
+      "detail": "对齐高差 -0.815 mm 达到低洼阈值 -0.55 mm，独立分流补冰。",
+      "status": "待补测",
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:43+00:00",
+      "history": []
+    },
+    "西侧#2": {
+      "key": "西侧#2",
+      "category": "补冰-低洼",
+      "reason_code": "低洼补冰",
+      "strip": "西侧",
+      "cell": 2,
+      "batch_ids": "NEW-SCANNER-1208,OLD-TABLE-1129",
+      "sample_id": "SW-N-W02",
+      "detail": "对齐高差 -0.644 mm 达到低洼阈值 -0.55 mm，独立分流补冰。",
+      "status": "待补测",
+      "first_seen_at": "2026-12-08T12:22:45+00:00",
+      "last_seen_at": "2026-12-08T12:26:43+00:00",
+      "history": []
+    }
+  },
+  "recheck_observations": {},
+  "signatures": [
+    {
+      "delivery_id": "DL-835DFFEF0582",
+      "reviewer": "reviewer@demo.local",
+      "note": "21:40 班次交付：东侧2、3格连续刮程签发。",
+      "signed_at": "2026-12-08T12:22:45+00:00",
+      "keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "new_keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "existing_keys": [],
+      "segments": [
+        "SG-E-01"
+      ]
+    },
+    {
+      "delivery_id": "DL-CD9B9698E8F0",
+      "reviewer": "reviewer@demo.local",
+      "note": "21:40 班次交付：勾选同条带连续刮程格。",
+      "signed_at": "2026-12-08T12:22:45+00:00",
+      "keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "new_keys": [],
+      "existing_keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "segments": [
+        "SG-E-01"
+      ]
+    },
+    {
+      "delivery_id": "DL-2A6D092270B9",
+      "reviewer": "reviewer@demo.local",
+      "note": "21:40 班次交付：东侧2、3格连续刮程签发。",
+      "signed_at": "2026-12-08T12:26:42+00:00",
+      "keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "new_keys": [],
+      "existing_keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "segments": [
+        "SG-E-01"
+      ]
+    },
+    {
+      "delivery_id": "DL-2721626E5D9A",
+      "reviewer": "reviewer@demo.local",
+      "note": "21:40 班次交付：勾选同条带连续刮程格。",
+      "signed_at": "2026-12-08T12:26:43+00:00",
+      "keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "new_keys": [],
+      "existing_keys": [
+        "东侧#2",
+        "东侧#3"
+      ],
+      "segments": [
+        "SG-E-01"
+      ]
+    }
+  ]
+}

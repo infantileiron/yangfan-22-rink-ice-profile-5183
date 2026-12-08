@@ -1,0 +1,5 @@
+﻿segment_id,strip,from_cell,through_cell,cell_count,cell_keys,member_sample_ids,peak_cell_key,peak_mean_mm,min_mean_mm,max_mean_mm,max_transformed_z,scan_count,batch_ids,unit_alignment,status
+SG-E-01,东侧,2,3,2,东侧#2;东侧#3,SW-N-E02;SW-1208-E02;SW-N-E03;SW-1208-E03,东侧#2,1.903275,1.57765,1.903275,2.163,2,NEW-SCANNER-1208;OLD-TABLE-1129,NEW-SCANNER-1208:0.001(cross_alignment)；OLD-TABLE-1129:1(header_envelope),待签发
+SG-E-02,东侧,5,5,1,东侧#5,SW-N-E05;SW-1208-E05,东侧#5,2.072475,2.072475,2.072475,2.1971,2,NEW-SCANNER-1208;OLD-TABLE-1129,NEW-SCANNER-1208:0.001(cross_alignment)；OLD-TABLE-1129:1(header_envelope),待签发
+SG-M-01,中线,4,5,2,中线#4;中线#5,SW-N-M04;SW-1208-M04;SW-N-M05;SW-1208-M05,中线#5,1.68975,1.548275,1.68975,2.1118,2,NEW-SCANNER-1208;OLD-TABLE-1129,NEW-SCANNER-1208:0.001(cross_alignment)；OLD-TABLE-1129:1(header_envelope),待签发
+SG-W-01,西侧,4,4,1,西侧#4,SW-N-W04;SW-1208-W04,西侧#4,1.408975,1.408975,1.408975,2.0262,2,NEW-SCANNER-1208;OLD-TABLE-1129,NEW-SCANNER-1208:0.001(cross_alignment)；OLD-TABLE-1129:1(header_envelope),待签发

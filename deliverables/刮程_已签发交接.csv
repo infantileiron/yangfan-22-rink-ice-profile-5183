@@ -1,0 +1,3 @@
+﻿segment_id,cell_key,strip,cell,sample_id,mean_mm,gauge_difference_mm,transformed_z,decision,reviewer,signed_at,review_note
+SG-E-01,东侧#2,东侧,2,SW-N-E02,1.903275,0.01155,2.163,计划刮冰,reviewer@demo.local,2026-12-08T12:22:45+00:00,21:40 班次交付：东侧2、3格连续刮程签发。
+SG-E-01,东侧#3,东侧,3,SW-N-E03,1.57765,0.0637,2.0805,计划刮冰,reviewer@demo.local,2026-12-08T12:22:45+00:00,21:40 班次交付：东侧2、3格连续刮程签发。
